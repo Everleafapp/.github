@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-label="Scanning wallets for exposed public keys">
+<style>
+.sweep{transform-origin:190px 130px;animation:spin 6s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.dot{opacity:0.15;animation:ping 6s linear infinite}
+@keyframes ping{0%{opacity:1}40%{opacity:0.25}100%{opacity:0.15}}
+@media (prefers-reduced-motion: reduce){.sweep,.dot{animation:none}.dot{opacity:1}}
+</style>
+<defs><linearGradient id="sw" x1="0" x2="1"><stop offset="0" stop-color="#19c2a8" stop-opacity="0"/><stop offset="1" stop-color="#19c2a8" stop-opacity="0.45"/></linearGradient></defs>
+<rect width="1200" height="260" fill="#0d1211"/>
+<circle cx="190" cy="130" r="35" fill="none" stroke="#3a4341" stroke-width="1"/><circle cx="190" cy="130" r="70" fill="none" stroke="#3a4341" stroke-width="1"/><circle cx="190" cy="130" r="105" fill="none" stroke="#3a4341" stroke-width="1"/>
+<line x1="85" y1="130" x2="295" y2="130" stroke="#3a4341"/><line x1="190" y1="25" x2="190" y2="235" stroke="#3a4341"/>
+<g class="sweep"><path d="M190 130 L190 25 A105 105 0 0 1 270.4 62.5 Z" fill="url(#sw)"/></g>
+<circle cx="194.7" cy="191.7" r="4" fill="#d23b2c" class="dot" style="animation-delay:2.93s"/><circle cx="135.8" cy="88.6" r="4" fill="#d23b2c" class="dot" style="animation-delay:5.12s"/><circle cx="274.2" cy="137.0" r="4" fill="#d23b2c" class="dot" style="animation-delay:1.58s"/><circle cx="199.5" cy="226.2" r="4" fill="#d23b2c" class="dot" style="animation-delay:2.91s"/><circle cx="219.3" cy="81.5" r="4" fill="#d23b2c" class="dot" style="animation-delay:0.52s"/><circle cx="230.3" cy="185.9" r="4" fill="#19c2a8" class="dot" style="animation-delay:2.40s"/><circle cx="113.7" cy="118.8" r="4" fill="#d23b2c" class="dot" style="animation-delay:4.64s"/><circle cx="262.1" cy="160.7" r="4" fill="#d23b2c" class="dot" style="animation-delay:1.88s"/><circle cx="182.9" cy="151.2" r="4" fill="#19c2a8" class="dot" style="animation-delay:3.31s"/><circle cx="115.8" cy="142.8" r="4" fill="#19c2a8" class="dot" style="animation-delay:4.34s"/><circle cx="169.7" cy="41.4" r="4" fill="#d23b2c" class="dot" style="animation-delay:5.78s"/><circle cx="207.1" cy="78.5" r="4" fill="#19c2a8" class="dot" style="animation-delay:0.31s"/><circle cx="209.9" cy="111.0" r="4" fill="#d23b2c" class="dot" style="animation-delay:0.77s"/><circle cx="209.4" cy="222.3" r="4" fill="#d23b2c" class="dot" style="animation-delay:2.80s"/><circle cx="159.8" cy="99.2" r="4" fill="#d23b2c" class="dot" style="animation-delay:5.26s"/><circle cx="154.6" cy="160.9" r="4" fill="#d23b2c" class="dot" style="animation-delay:3.82s"/><circle cx="112.6" cy="84.7" r="4" fill="#d23b2c" class="dot" style="animation-delay:5.01s"/><circle cx="267.5" cy="92.9" r="4" fill="#19c2a8" class="dot" style="animation-delay:1.07s"/><circle cx="174.5" cy="101.3" r="4" fill="#19c2a8" class="dot" style="animation-delay:5.53s"/><circle cx="277.5" cy="110.2" r="4" fill="#d23b2c" class="dot" style="animation-delay:1.29s"/><circle cx="181.8" cy="94.7" r="4" fill="#19c2a8" class="dot" style="animation-delay:5.78s"/><circle cx="152.5" cy="111.3" r="4" fill="#d23b2c" class="dot" style="animation-delay:4.94s"/>
+<g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16">
+<text x="360" y="84" fill="#eceeed">scan   → which keys are already public on-chain</text>
+<text x="360" y="118" fill="#eceeed">plan   → where each coin should go, in order</text>
+<text x="360" y="152" fill="#eceeed">move   → unsigned transactions you sign yourself</text>
+<text x="360" y="186" fill="#eceeed">hold   → a vault only one-time hash keys can open</text>
+<circle cx="366" cy="222" r="4" fill="#d23b2c"/><text x="378" y="227" fill="#8f9997" font-size="13">exposed key</text>
+<circle cx="490" cy="222" r="4" fill="#19c2a8"/><text x="502" y="227" fill="#8f9997" font-size="13">key never revealed</text>
+</g>
+</svg>
