@@ -136,7 +136,7 @@ bitcoin-quantum-tools explain p2wpkh
 bitcoin-quantum-tools explain            # every type
 ```
 
-### [pq-site-check](https://github.com/Everleafapp/pq-site-check) &nbsp;<sub>new · first release in progress</sub>
+### [pq-site-check](https://github.com/Everleafapp/pq-site-check) &nbsp;<sub>new</sub>
 
 Does your website, API, RPC or SSH server already use quantum-safe key exchange (X25519MLKEM768)? Plain-language
 answers, fix steps per server, and a CycloneDX CBOM you can hand to your security team.
@@ -183,20 +183,20 @@ snforge test                          # 73 tests
 cd signer && npm ci && npm test       # 35 tests
 ```
 
-### [solana-upgrade-guard](https://github.com/Everleafapp/solana-upgrade-guard) &nbsp;<sub>new · first release in progress</sub>
+### [solana-upgrade-guard](https://github.com/Everleafapp/solana-upgrade-guard) &nbsp;<sub>new</sub>
 
 One leaked key can replace a whole Solana program. This guard holds a program's upgrade authority and only allows an
 upgrade with a one-time hash signature, a public waiting period and, optionally, a Squads co-sign.
 
-### [solana-authority-audit](https://github.com/Everleafapp/solana-authority-audit) &nbsp;<sub>new · first release in progress</sub>
+### [solana-authority-audit](https://github.com/Everleafapp/solana-authority-audit) &nbsp;<sub>new</sub>
 
 Who can upgrade this program, mint this token, freeze accounts or change the multisig? A read-only tool that lists every
 authority behind a Solana project and how safe each key is.
 
-### [stake-bunker](https://github.com/Everleafapp/stake-bunker) &nbsp;<sub>new · first release in progress</sub>
+### [stake-bunker](https://github.com/Everleafapp/stake-bunker) &nbsp;<sub>new</sub>
 
-Lock staked SOL behind a one-time hash key with a delay, so a stolen withdraw key alone can't take it. Unsigned
-transactions only.
+Lock staked SOL behind a one-time hash key with a delay, so a stolen withdraw key alone can't take it. A program
+becomes the stake's lockup custodian and only co-signs after a hash-signed approval and a waiting period.
 
 <img src="assets/divider.svg" width="100%" alt="">
 
