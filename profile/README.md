@@ -141,6 +141,23 @@ bitcoin-quantum-tools explain            # every type
 Does your website, API, RPC or SSH server already use quantum-safe key exchange (X25519MLKEM768)? Plain-language
 answers, fix steps per server, and a CycloneDX CBOM you can hand to your security team.
 
+### [pq-server-recipes](https://github.com/Everleafapp/pq-server-recipes) &nbsp;<sub>new</sub>
+
+Copy-paste configs that turn on hybrid post-quantum key exchange (X25519MLKEM768) for nginx, Caddy, HAProxy, Node.js,
+Go and Java, with the versions each one needs. Every recipe we could run on one machine was checked with
+pq-site-check, next to a classical control; AWS and Cloudflare are documented from their own pages.
+
+### [wallet-pq-matrix](https://github.com/Everleafapp/wallet-pq-matrix) &nbsp;<sub>new</sub>
+
+Which wallets sign with what, and what each has said about post-quantum signing: 14 wallets, every cell with a source
+link and the date it was checked. When a source doesn't say, the cell says "unknown". JSON and CSV, CC BY 4.0.
+
+### [pq-claims-lint](https://github.com/Everleafapp/pq-claims-lint) &nbsp;<sub>new</sub>
+
+A linter for docs and code comments that catches post-quantum overclaims before they ship: "quantum-proof",
+"FIPS 206" for a draft standard, security levels with no source, "soon" with no date. Text, JSON or SARIF output, and
+it runs in CI.
+
 <img src="assets/divider.svg" width="100%" alt="">
 
 ## 🍃 Vaults and accounts
